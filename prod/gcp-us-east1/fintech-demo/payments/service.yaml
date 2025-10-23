@@ -1,0 +1,6 @@
+name: payments
+service:
+  image: samirachoscalac/akka-demo:payments-0.0.0-prod
+  resources:
+    runtime:
+      mode: embedded
